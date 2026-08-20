@@ -1,0 +1,38 @@
+
+
+git config --global user.name "Prikshit Sharma"
+git config --global user.email "prikshit@example.com"
+
+
+cd /d D:\Projects\MyRepo
+
+
+
+touch .gitignore
+
+
+
+notepad .gitignore
+
+cat .gitignore
+
+git check-ignore -v similarity.pkl
+
+
+rm -rf .git
+
+$ git init
+
+$ git add .
+
+$ git commit -m "commit msg"
+
+git status
+
+$ git branch -M master
+
+
+git remote set-url origin https://github.com/learntoCodePrikshit/Movie-Recommendation-App.git
+$ git remote add origin https://github.com/learntoCodePrikshit/Movie-Recommendation-App.git
+
+$ git push origin master
