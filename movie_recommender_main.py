@@ -15,14 +15,23 @@ st.set_page_config(
 
 
 # ---------------------------
+# TMDB API CONFIGURATION
+# ---------------------------
+TMDB_API_KEY = st.secrets["TMDB_API_KEY"]
+
+
+# ---------------------------
 # FETCH POSTER FROM TMDB
 # ---------------------------
+@st.cache_data(ttl=86400, show_spinner=False)
 def fetch_poster(movie_id):
+
+    movie_id = int(movie_id)
 
     url = f"https://api.themoviedb.org/3/movie/{movie_id}"
 
     params = {
-        "api_key": "8265bd1679663a7ea12ac168da84d2e8",
+        "api_key": TMDB_API_KEY,
         "language": "en-US"
     }
 
@@ -45,9 +54,10 @@ def fetch_poster(movie_id):
         return None
 
     except requests.exceptions.RequestException as e:
-        print("Poster error:", movie_id, e)
-        return None
 
+        print("Poster error:", movie_id, type(e).__name__)
+
+        return None
 
 #
 

@@ -1,6 +1,31 @@
-
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Confidential API credentials
 .env
+Api.txt
+.streamlit/secrets.toml
+
+# IDE settings
 .idea/
+.vscode/
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Bollywood temporary checkpoints
+bollywood_checkpoint.jsonl
+bollywood_credits_checkpoint.jsonl
+
+# Duplicate compressed dataset
+tmdb_5000_credits.csv.zip
+
+# Temporary files
+*.log
+*.tmp
